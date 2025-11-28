@@ -1,4 +1,4 @@
-# whatsapp
+# WhatsApp
 
 A new Flutter project.
 
